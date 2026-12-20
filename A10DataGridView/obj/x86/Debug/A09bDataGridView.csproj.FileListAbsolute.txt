@@ -1,0 +1,9 @@
+D:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A09bDataGridView\obj\x86\Debug\A09aDataGridView.exe
+D:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A09bDataGridView\obj\x86\Debug\A09aDataGridView.pdb
+D:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A09bDataGridView\obj\x86\Debug\ResolveAssemblyReference.cache
+D:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A09bDataGridView\obj\x86\Debug\A09bDataGridView.Form1.resources
+D:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A09bDataGridView\obj\x86\Debug\A09aDataGridView.Properties.Resources.resources
+D:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A09bDataGridView\obj\x86\Debug\GenerateResource.read.1.tlog
+D:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A09bDataGridView\obj\x86\Debug\GenerateResource.write.1.tlog
+D:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A09bDataGridView\bin\Debug\A09aDataGridView.exe
+D:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A09bDataGridView\bin\Debug\A09aDataGridView.pdb

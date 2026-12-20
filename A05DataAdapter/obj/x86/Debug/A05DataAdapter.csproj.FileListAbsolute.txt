@@ -1,0 +1,21 @@
+D:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A05DataAdapter\bin\Debug\A05DataAdapter.exe
+D:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A05DataAdapter\bin\Debug\A05DataAdapter.pdb
+D:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A05DataAdapter\obj\x86\Debug\ResolveAssemblyReference.cache
+D:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A05DataAdapter\obj\x86\Debug\A05DataAdapter.exe
+D:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A05DataAdapter\obj\x86\Debug\A05DataAdapter.pdb
+C:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A05DataAdapter\bin\Debug\A05DataAdapter.exe
+C:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A05DataAdapter\bin\Debug\A05DataAdapter.pdb
+C:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A05DataAdapter\obj\x86\Debug\A05DataAdapter.exe
+C:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A05DataAdapter\obj\x86\Debug\A05DataAdapter.pdb
+C:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A05DataAdapter\obj\x86\Debug\A05DataAdapter.csprojResolveAssemblyReference.cache
+C:\HTL\Lehrstoff\4INFI\6 ADO.NET\pgm\A05DataAdapter\bin\Debug\A05DataAdapter.exe
+C:\HTL\Lehrstoff\4INFI\6 ADO.NET\pgm\A05DataAdapter\bin\Debug\A05DataAdapter.pdb
+C:\HTL\Lehrstoff\4INFI\6 ADO.NET\pgm\A05DataAdapter\obj\x86\Debug\A05DataAdapter.exe
+C:\HTL\Lehrstoff\4INFI\6 ADO.NET\pgm\A05DataAdapter\obj\x86\Debug\A05DataAdapter.pdb
+C:\HTL\Lehrstoff\4INFI\6 ADO.NET\pgm\A05DataAdapter\obj\x86\Debug\A05DataAdapter.csprojAssemblyReference.cache
+C:\HTL\Lehrstoff\_04 INFI\6 ADO.NET\pgm\A05DataAdapter\bin\Debug\A05DataAdapter.exe
+C:\HTL\Lehrstoff\_04 INFI\6 ADO.NET\pgm\A05DataAdapter\bin\Debug\A05DataAdapter.pdb
+C:\HTL\Lehrstoff\_04 INFI\6 ADO.NET\pgm\A05DataAdapter\obj\x86\Debug\A05DataAdapter.csproj.CoreCompileInputs.cache
+C:\HTL\Lehrstoff\_04 INFI\6 ADO.NET\pgm\A05DataAdapter\obj\x86\Debug\A05DataAdapter.exe
+C:\HTL\Lehrstoff\_04 INFI\6 ADO.NET\pgm\A05DataAdapter\obj\x86\Debug\A05DataAdapter.pdb
+C:\HTL\Lehrstoff\_04 INFI\6 ADO.NET\pgm\A05DataAdapter\obj\x86\Debug\A05DataAdapter.csproj.AssemblyReference.cache

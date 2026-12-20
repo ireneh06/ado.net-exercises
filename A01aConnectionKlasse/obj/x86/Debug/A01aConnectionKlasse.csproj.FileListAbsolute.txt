@@ -1,0 +1,34 @@
+D:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A01aConnectionKlasse\obj\x86\Debug\ResolveAssemblyReference.cache
+D:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A01aConnectionKlasse\obj\x86\Debug\A01aConnectionKlasse.Form1.resources
+D:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A01aConnectionKlasse\obj\x86\Debug\A01aConnectionKlasse.Properties.Resources.resources
+D:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A01aConnectionKlasse\obj\x86\Debug\GenerateResource.read.1.tlog
+D:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A01aConnectionKlasse\obj\x86\Debug\GenerateResource.write.1.tlog
+D:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A01aConnectionKlasse\bin\Debug\A01aConnectionKlasse.exe
+D:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A01aConnectionKlasse\bin\Debug\A01aConnectionKlasse.pdb
+D:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A01aConnectionKlasse\obj\x86\Debug\A01aConnectionKlasse.exe
+D:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A01aConnectionKlasse\obj\x86\Debug\A01aConnectionKlasse.pdb
+C:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A01aConnectionKlasse\obj\x86\Debug\A01aConnectionKlasse.exe
+C:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A01aConnectionKlasse\obj\x86\Debug\A01aConnectionKlasse.pdb
+C:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A01aConnectionKlasse\bin\Debug\A01aConnectionKlasse.exe
+C:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A01aConnectionKlasse\bin\Debug\A01aConnectionKlasse.pdb
+C:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A01aConnectionKlasse\obj\x86\Debug\A01aConnectionKlasse.csprojResolveAssemblyReference.cache
+C:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A01aConnectionKlasse\obj\x86\Debug\A01aConnectionKlasse.Form1.resources
+C:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A01aConnectionKlasse\obj\x86\Debug\A01aConnectionKlasse.Properties.Resources.resources
+C:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A01aConnectionKlasse\obj\x86\Debug\A01aConnectionKlasse.csproj.GenerateResource.Cache
+C:\HTL\Lehrstoff\4INFI\6 ADO.NET\pgm\A01aConnectionKlasse\obj\x86\Debug\A01aConnectionKlasse.exe
+C:\HTL\Lehrstoff\4INFI\6 ADO.NET\pgm\A01aConnectionKlasse\obj\x86\Debug\A01aConnectionKlasse.pdb
+C:\HTL\Lehrstoff\4INFI\6 ADO.NET\pgm\A01aConnectionKlasse\bin\Debug\A01aConnectionKlasse.exe
+C:\HTL\Lehrstoff\4INFI\6 ADO.NET\pgm\A01aConnectionKlasse\bin\Debug\A01aConnectionKlasse.pdb
+C:\HTL\Lehrstoff\4INFI\6 ADO.NET\pgm\A01aConnectionKlasse\obj\x86\Debug\A01aConnectionKlasse.Form1.resources
+C:\HTL\Lehrstoff\4INFI\6 ADO.NET\pgm\A01aConnectionKlasse\obj\x86\Debug\A01aConnectionKlasse.Properties.Resources.resources
+C:\HTL\Lehrstoff\4INFI\6 ADO.NET\pgm\A01aConnectionKlasse\obj\x86\Debug\A01aConnectionKlasse.csproj.GenerateResource.cache
+C:\HTL\Lehrstoff\4INFI\6 ADO.NET\pgm\A01aConnectionKlasse\obj\x86\Debug\A01aConnectionKlasse.csprojAssemblyReference.cache
+C:\HTL\Lehrstoff\_04 INFI\6 ADO.NET\pgm\A01aConnectionKlasse\bin\Debug\A01aConnectionKlasse.exe
+C:\HTL\Lehrstoff\_04 INFI\6 ADO.NET\pgm\A01aConnectionKlasse\bin\Debug\A01aConnectionKlasse.pdb
+C:\HTL\Lehrstoff\_04 INFI\6 ADO.NET\pgm\A01aConnectionKlasse\obj\x86\Debug\A01aConnectionKlasse.Form1.resources
+C:\HTL\Lehrstoff\_04 INFI\6 ADO.NET\pgm\A01aConnectionKlasse\obj\x86\Debug\A01aConnectionKlasse.Properties.Resources.resources
+C:\HTL\Lehrstoff\_04 INFI\6 ADO.NET\pgm\A01aConnectionKlasse\obj\x86\Debug\A01aConnectionKlasse.csproj.GenerateResource.cache
+C:\HTL\Lehrstoff\_04 INFI\6 ADO.NET\pgm\A01aConnectionKlasse\obj\x86\Debug\A01aConnectionKlasse.csproj.CoreCompileInputs.cache
+C:\HTL\Lehrstoff\_04 INFI\6 ADO.NET\pgm\A01aConnectionKlasse\obj\x86\Debug\A01aConnectionKlasse.exe
+C:\HTL\Lehrstoff\_04 INFI\6 ADO.NET\pgm\A01aConnectionKlasse\obj\x86\Debug\A01aConnectionKlasse.pdb
+C:\HTL\Lehrstoff\_04 INFI\6 ADO.NET\pgm\A01aConnectionKlasse\obj\x86\Debug\A01aConnectionKlasse.csproj.AssemblyReference.cache

@@ -1,0 +1,9 @@
+D:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A08DataReader\bin\Debug\A08DataReader.exe
+D:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A08DataReader\bin\Debug\A08DataReader.pdb
+D:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A08DataReader\obj\x86\Debug\ResolveAssemblyReference.cache
+D:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A08DataReader\obj\x86\Debug\A08DataReader.Form1.resources
+D:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A08DataReader\obj\x86\Debug\A08DataReader.Properties.Resources.resources
+D:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A08DataReader\obj\x86\Debug\GenerateResource.read.1.tlog
+D:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A08DataReader\obj\x86\Debug\GenerateResource.write.1.tlog
+D:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A08DataReader\obj\x86\Debug\A08DataReader.exe
+D:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A08DataReader\obj\x86\Debug\A08DataReader.pdb

@@ -1,0 +1,21 @@
+D:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A03DataReader\obj\x86\Debug\ResolveAssemblyReference.cache
+D:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A03DataReader\bin\Debug\A03DataReader.exe
+D:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A03DataReader\bin\Debug\A03DataReader.pdb
+D:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A03DataReader\obj\x86\Debug\A03DataReader.exe
+D:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A03DataReader\obj\x86\Debug\A03DataReader.pdb
+C:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A03DataReader\bin\Debug\A03DataReader.exe
+C:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A03DataReader\bin\Debug\A03DataReader.pdb
+C:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A03DataReader\obj\x86\Debug\A03DataReader.csprojResolveAssemblyReference.cache
+C:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A03DataReader\obj\x86\Debug\A03DataReader.exe
+C:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A03DataReader\obj\x86\Debug\A03DataReader.pdb
+C:\HTL\Lehrstoff\4INFI\6 ADO.NET\pgm\A03DataReader\bin\Debug\A03DataReader.exe
+C:\HTL\Lehrstoff\4INFI\6 ADO.NET\pgm\A03DataReader\bin\Debug\A03DataReader.pdb
+C:\HTL\Lehrstoff\4INFI\6 ADO.NET\pgm\A03DataReader\obj\x86\Debug\A03DataReader.exe
+C:\HTL\Lehrstoff\4INFI\6 ADO.NET\pgm\A03DataReader\obj\x86\Debug\A03DataReader.pdb
+C:\HTL\Lehrstoff\4INFI\6 ADO.NET\pgm\A03DataReader\obj\x86\Debug\A03DataReader.csprojAssemblyReference.cache
+C:\HTL\Lehrstoff\_04 INFI\6 ADO.NET\pgm\A03DataReader\bin\Debug\A03DataReader.exe
+C:\HTL\Lehrstoff\_04 INFI\6 ADO.NET\pgm\A03DataReader\bin\Debug\A03DataReader.pdb
+C:\HTL\Lehrstoff\_04 INFI\6 ADO.NET\pgm\A03DataReader\obj\x86\Debug\A03DataReader.csproj.CoreCompileInputs.cache
+C:\HTL\Lehrstoff\_04 INFI\6 ADO.NET\pgm\A03DataReader\obj\x86\Debug\A03DataReader.exe
+C:\HTL\Lehrstoff\_04 INFI\6 ADO.NET\pgm\A03DataReader\obj\x86\Debug\A03DataReader.pdb
+C:\HTL\Lehrstoff\_04 INFI\6 ADO.NET\pgm\A03DataReader\obj\x86\Debug\A03DataReader.csproj.AssemblyReference.cache

@@ -1,0 +1,9 @@
+D:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A01bConnectionKlasse\bin\Debug\A01aConnectionKlasse.exe
+D:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A01bConnectionKlasse\bin\Debug\A01aConnectionKlasse.pdb
+D:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A01bConnectionKlasse\obj\x86\Debug\ResolveAssemblyReference.cache
+D:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A01bConnectionKlasse\obj\x86\Debug\A01aConnectionKlasse.Form1.resources
+D:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A01bConnectionKlasse\obj\x86\Debug\A01aConnectionKlasse.Properties.Resources.resources
+D:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A01bConnectionKlasse\obj\x86\Debug\GenerateResource.read.1.tlog
+D:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A01bConnectionKlasse\obj\x86\Debug\GenerateResource.write.1.tlog
+D:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A01bConnectionKlasse\obj\x86\Debug\A01aConnectionKlasse.exe
+D:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A01bConnectionKlasse\obj\x86\Debug\A01aConnectionKlasse.pdb

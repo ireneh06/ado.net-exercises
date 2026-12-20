@@ -1,0 +1,20 @@
+C:\HTL\Lehrstoff\4INFI\6 ADO.NET\pgm\A06DataViewVS\obj\Debug\A06DataViewVS.csprojAssemblyReference.cache
+C:\HTL\Lehrstoff\4INFI\6 ADO.NET\pgm\A06DataViewVS\obj\Debug\A06DataViewVS.Form1.resources
+C:\HTL\Lehrstoff\4INFI\6 ADO.NET\pgm\A06DataViewVS\obj\Debug\A06DataViewVS.Properties.Resources.resources
+C:\HTL\Lehrstoff\4INFI\6 ADO.NET\pgm\A06DataViewVS\obj\Debug\A06DataViewVS.csproj.GenerateResource.cache
+C:\HTL\Lehrstoff\4INFI\6 ADO.NET\pgm\A06DataViewVS\bin\Debug\A06DataViewVS.exe.config
+C:\HTL\Lehrstoff\4INFI\6 ADO.NET\pgm\A06DataViewVS\bin\Debug\A06DataViewVS.exe
+C:\HTL\Lehrstoff\4INFI\6 ADO.NET\pgm\A06DataViewVS\bin\Debug\A06DataViewVS.pdb
+C:\HTL\Lehrstoff\4INFI\6 ADO.NET\pgm\A06DataViewVS\obj\Debug\A06DataViewVS.exe
+C:\HTL\Lehrstoff\4INFI\6 ADO.NET\pgm\A06DataViewVS\obj\Debug\A06DataViewVS.pdb
+C:\HTL\Lehrstoff\_04 INFI\6 ADO.NET\pgm\A06DataViewVS\bin\Debug\A06DataViewVS.exe.config
+C:\HTL\Lehrstoff\_04 INFI\6 ADO.NET\pgm\A06DataViewVS\bin\Debug\A06DataViewVS.exe
+C:\HTL\Lehrstoff\_04 INFI\6 ADO.NET\pgm\A06DataViewVS\bin\Debug\A06DataViewVS.pdb
+C:\HTL\Lehrstoff\_04 INFI\6 ADO.NET\pgm\A06DataViewVS\obj\Debug\A06DataViewVS.csproj.AssemblyReference.cache
+C:\HTL\Lehrstoff\_04 INFI\6 ADO.NET\pgm\A06DataViewVS\obj\Debug\A06DataViewVS.Form1.resources
+C:\HTL\Lehrstoff\_04 INFI\6 ADO.NET\pgm\A06DataViewVS\obj\Debug\A06DataViewVS.Properties.Resources.resources
+C:\HTL\Lehrstoff\_04 INFI\6 ADO.NET\pgm\A06DataViewVS\obj\Debug\A06DataViewVS.csproj.GenerateResource.cache
+C:\HTL\Lehrstoff\_04 INFI\6 ADO.NET\pgm\A06DataViewVS\obj\Debug\A06DataViewVS.csproj.CoreCompileInputs.cache
+C:\HTL\Lehrstoff\_04 INFI\6 ADO.NET\pgm\A06DataViewVS\obj\Debug\A06DataViewVS.exe
+C:\HTL\Lehrstoff\_04 INFI\6 ADO.NET\pgm\A06DataViewVS\obj\Debug\A06DataViewVS.pdb
+C:\HTL\Lehrstoff\_04 INFI\6 ADO.NET\pgm\A06DataViewVS\obj\Debug\A06DataViewVS.csproj.SuggestedBindingRedirects.cache

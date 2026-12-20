@@ -1,0 +1,36 @@
+D:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A11Datenbindung\bin\Debug\A11Datenbindung.exe
+D:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A11Datenbindung\bin\Debug\A11Datenbindung.pdb
+D:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A11Datenbindung\obj\x86\Debug\ResolveAssemblyReference.cache
+D:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A11Datenbindung\obj\x86\Debug\A11Datenbindung.Properties.Resources.resources
+D:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A11Datenbindung\obj\x86\Debug\GenerateResource.read.1.tlog
+D:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A11Datenbindung\obj\x86\Debug\GenerateResource.write.1.tlog
+D:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A11Datenbindung\obj\x86\Debug\A11Datenbindung.exe
+D:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A11Datenbindung\obj\x86\Debug\A11Datenbindung.pdb
+D:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A11Datenbindung\bin\Debug\A11Datenbindung.exe.config
+D:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A11Datenbindung\obj\x86\Debug\A11Datenbindung.frmKunden.resources
+C:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A11Datenbindung\bin\Debug\A11Datenbindung.exe.config
+C:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A11Datenbindung\bin\Debug\A11Datenbindung.exe
+C:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A11Datenbindung\bin\Debug\A11Datenbindung.pdb
+C:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A11Datenbindung\obj\x86\Debug\A11Datenbindung.frmKunden.resources
+C:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A11Datenbindung\obj\x86\Debug\A11Datenbindung.Properties.Resources.resources
+C:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A11Datenbindung\obj\x86\Debug\A11Datenbindung.csproj.GenerateResource.Cache
+C:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A11Datenbindung\obj\x86\Debug\A11Datenbindung.exe
+C:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A11Datenbindung\obj\x86\Debug\A11Datenbindung.pdb
+C:\HTL\Lehrstoff\4INFI\6 ADO.NET\pgm\A11Datenbindung\bin\Debug\A11Datenbindung.exe.config
+C:\HTL\Lehrstoff\4INFI\6 ADO.NET\pgm\A11Datenbindung\obj\x86\Debug\A11Datenbindung.exe
+C:\HTL\Lehrstoff\4INFI\6 ADO.NET\pgm\A11Datenbindung\obj\x86\Debug\A11Datenbindung.pdb
+C:\HTL\Lehrstoff\4INFI\6 ADO.NET\pgm\A11Datenbindung\bin\Debug\A11Datenbindung.exe
+C:\HTL\Lehrstoff\4INFI\6 ADO.NET\pgm\A11Datenbindung\bin\Debug\A11Datenbindung.pdb
+C:\HTL\Lehrstoff\4INFI\6 ADO.NET\pgm\A11Datenbindung\obj\x86\Debug\A11Datenbindung.frmKunden.resources
+C:\HTL\Lehrstoff\4INFI\6 ADO.NET\pgm\A11Datenbindung\obj\x86\Debug\A11Datenbindung.Properties.Resources.resources
+C:\HTL\Lehrstoff\4INFI\6 ADO.NET\pgm\A11Datenbindung\obj\x86\Debug\A11Datenbindung.csproj.GenerateResource.Cache
+C:\HTL\Lehrstoff\_04 INFI\6 ADO.NET\pgm\A11Datenbindung\bin\Debug\A11Datenbindung.exe.config
+C:\HTL\Lehrstoff\_04 INFI\6 ADO.NET\pgm\A11Datenbindung\bin\Debug\A11Datenbindung.exe
+C:\HTL\Lehrstoff\_04 INFI\6 ADO.NET\pgm\A11Datenbindung\bin\Debug\A11Datenbindung.pdb
+C:\HTL\Lehrstoff\_04 INFI\6 ADO.NET\pgm\A11Datenbindung\obj\x86\Debug\A11Datenbindung.frmKunden.resources
+C:\HTL\Lehrstoff\_04 INFI\6 ADO.NET\pgm\A11Datenbindung\obj\x86\Debug\A11Datenbindung.Properties.Resources.resources
+C:\HTL\Lehrstoff\_04 INFI\6 ADO.NET\pgm\A11Datenbindung\obj\x86\Debug\A11Datenbindung.csproj.GenerateResource.cache
+C:\HTL\Lehrstoff\_04 INFI\6 ADO.NET\pgm\A11Datenbindung\obj\x86\Debug\A11Datenbindung.csproj.CoreCompileInputs.cache
+C:\HTL\Lehrstoff\_04 INFI\6 ADO.NET\pgm\A11Datenbindung\obj\x86\Debug\A11Datenbindung.exe
+C:\HTL\Lehrstoff\_04 INFI\6 ADO.NET\pgm\A11Datenbindung\obj\x86\Debug\A11Datenbindung.pdb
+C:\HTL\Lehrstoff\_04 INFI\6 ADO.NET\pgm\A11Datenbindung\obj\x86\Debug\A11Datenbindung.csproj.AssemblyReference.cache

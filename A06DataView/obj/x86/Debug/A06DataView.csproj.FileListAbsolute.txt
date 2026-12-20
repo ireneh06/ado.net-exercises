@@ -1,0 +1,33 @@
+D:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A06DataView\obj\x86\Debug\ResolveAssemblyReference.cache
+D:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A06DataView\obj\x86\Debug\A06DataView.Form1.resources
+D:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A06DataView\obj\x86\Debug\A06DataView.Properties.Resources.resources
+D:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A06DataView\obj\x86\Debug\GenerateResource.read.1.tlog
+D:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A06DataView\obj\x86\Debug\GenerateResource.write.1.tlog
+D:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A06DataView\bin\Debug\A06DataView.exe
+D:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A06DataView\bin\Debug\A06DataView.pdb
+D:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A06DataView\obj\x86\Debug\A06DataView.exe
+D:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A06DataView\obj\x86\Debug\A06DataView.pdb
+C:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A06DataView\bin\Debug\A06DataView.exe
+C:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A06DataView\bin\Debug\A06DataView.pdb
+C:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A06DataView\obj\x86\Debug\A06DataView.Form1.resources
+C:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A06DataView\obj\x86\Debug\A06DataView.Properties.Resources.resources
+C:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A06DataView\obj\x86\Debug\A06DataView.csproj.GenerateResource.Cache
+C:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A06DataView\obj\x86\Debug\A06DataView.exe
+C:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A06DataView\obj\x86\Debug\A06DataView.pdb
+C:\HTL\Lehrstoff\4BIBI\4BIBI\6 ADO.NET\pgm\A06DataView\obj\x86\Debug\A06DataView.csprojResolveAssemblyReference.cache
+C:\HTL\Lehrstoff\4INFI\6 ADO.NET\pgm\A06DataView\obj\x86\Debug\A06DataView.Form1.resources
+C:\HTL\Lehrstoff\4INFI\6 ADO.NET\pgm\A06DataView\obj\x86\Debug\A06DataView.Properties.Resources.resources
+C:\HTL\Lehrstoff\4INFI\6 ADO.NET\pgm\A06DataView\obj\x86\Debug\A06DataView.csproj.GenerateResource.Cache
+C:\HTL\Lehrstoff\4INFI\6 ADO.NET\pgm\A06DataView\obj\x86\Debug\A06DataView.exe
+C:\HTL\Lehrstoff\4INFI\6 ADO.NET\pgm\A06DataView\bin\Debug\A06DataView.exe
+C:\HTL\Lehrstoff\4INFI\6 ADO.NET\pgm\A06DataView\bin\Debug\A06DataView.pdb
+C:\HTL\Lehrstoff\4INFI\6 ADO.NET\pgm\A06DataView\obj\x86\Debug\A06DataView.pdb
+C:\HTL\Lehrstoff\_04 INFI\6 ADO.NET\pgm\A06DataView\bin\Debug\A06DataView.exe
+C:\HTL\Lehrstoff\_04 INFI\6 ADO.NET\pgm\A06DataView\bin\Debug\A06DataView.pdb
+C:\HTL\Lehrstoff\_04 INFI\6 ADO.NET\pgm\A06DataView\obj\x86\Debug\A06DataView.Form1.resources
+C:\HTL\Lehrstoff\_04 INFI\6 ADO.NET\pgm\A06DataView\obj\x86\Debug\A06DataView.Properties.Resources.resources
+C:\HTL\Lehrstoff\_04 INFI\6 ADO.NET\pgm\A06DataView\obj\x86\Debug\A06DataView.csproj.GenerateResource.cache
+C:\HTL\Lehrstoff\_04 INFI\6 ADO.NET\pgm\A06DataView\obj\x86\Debug\A06DataView.csproj.CoreCompileInputs.cache
+C:\HTL\Lehrstoff\_04 INFI\6 ADO.NET\pgm\A06DataView\obj\x86\Debug\A06DataView.exe
+C:\HTL\Lehrstoff\_04 INFI\6 ADO.NET\pgm\A06DataView\obj\x86\Debug\A06DataView.pdb
+C:\HTL\Lehrstoff\_04 INFI\6 ADO.NET\pgm\A06DataView\obj\x86\Debug\A06DataView.csproj.AssemblyReference.cache
